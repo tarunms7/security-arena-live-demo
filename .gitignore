@@ -1,0 +1,13 @@
+.next
+node_modules
+dist
+coverage
+artifacts/*
+!artifacts/baseline/
+!artifacts/baseline/raid-shop.json
+.forge
+.DS_Store
+*.log
+*.tsbuildinfo
+lab/raid-shop/.git
+lab/raid-shop/.gitignore.lock
